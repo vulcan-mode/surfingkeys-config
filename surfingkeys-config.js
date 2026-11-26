@@ -4,7 +4,8 @@ settings.blocklistPattern = /^https?:\/\/([^\/]+\.)?monovoz\.com(?=[:\/?#]|$)/i;
 api.imap('<Alt-a>', '<Ctrl-a>');
 api.iunmap('<Ctrl-a>');
 api.map('e', 'd');
-api.unmap('X');
+// Disable closing tabs with x; preserve X to reopen the last closed tab.
+api.unmap('x');
 
 // Tab navigation
 api.map('<Ctrl-Alt-ArrowLeft>', 'E');
